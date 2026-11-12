@@ -65,10 +65,3 @@ Evolución / variante de la aplicación de alarma comunitaria en Java.
 </p>
 
 ---
-
-## 📊 Estadísticas
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=jgongall&show_icons=true&count_private=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jgongall&layout=compact&theme=tokyonight" />
-</p>
